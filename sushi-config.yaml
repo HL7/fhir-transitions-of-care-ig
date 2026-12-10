@@ -79,6 +79,7 @@ menu:
   Table of Contents: toc.html
   Guidance:
     General Guidance: guidance.html
+    TOC Data Exchange: toc_data_exchange.html
     Use Cases, Personas, and Scenarios: usecases_personas.html
     Formal Specification: formal_specification.html
     Discipline-Specific Information: disciplines.html
@@ -114,6 +115,8 @@ pages:
     title: PACIO Transitions of Care Implementation Guide
   guidance.md:
     title: General Guidance
+  toc_data_exchange.md:
+    title: TOC Data Exchange
   usecases_personas.md:
     title: Use Cases, Personas, and Scenarios
   disciplines.md:

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="477" viewBox="0 0 760 477" role="img" aria-labelledby="title desc">
+  <title id="title">TOC Transaction Bundle structure</title>
+  <desc id="desc">The TOC DocumentReference is an entry inside the Transaction Bundle. Its attachment URL points to the TOC Composition entry. The Composition refers to the Patient and clinical resources. Each illustrated entry includes a PUT request with a relative target URL.</desc>
+  <defs>
+    <style>
+      text { fill: #172b3c; font-family: Arial, sans-serif; }
+      .heading { font-size: 22px; font-weight: bold; }
+      .resource { font-size: 18px; font-weight: bold; }
+      .detail { font-size: 16px; }
+      .code { font-family: Consolas, 'Liberation Mono', monospace; font-size: 16px; }
+      .entry { fill: #ffffff; stroke: #c3ccd3; }
+      .accent { fill: #784a17; }
+    </style>
+  </defs>
+
+  <g id="transaction-bundle">
+    <rect x="24" y="16" width="712" height="444" rx="10" fill="#fff3e3" stroke="#b8803c" stroke-width="1.5"/>
+    <text x="44" y="48" class="heading">TOC Bundle</text>
+    <text x="716" y="48" text-anchor="end" class="code accent">type = transaction</text>
+
+    <g id="document-index-entry">
+      <rect x="44" y="66" width="672" height="67" rx="6" fill="#edf3f8" stroke="#a4b5c3"/>
+      <text x="60" y="93" class="resource">TOC DocumentReference</text>
+      <text x="700" y="93" text-anchor="end" class="code accent">PUT DocumentReference/{id}</text>
+      <text x="60" y="118" class="code">content.attachment.url</text>
+    </g>
+
+    <g id="attachment-link">
+      <line x1="380" y1="133" x2="380" y2="166" stroke="#85521c" stroke-width="2"/>
+      <polygon points="374,165 386,165 380,174" fill="#85521c"/>
+    </g>
+
+    <g id="composition-entry">
+      <rect x="44" y="176" width="672" height="88" rx="6" class="entry"/>
+      <text x="60" y="203" class="resource">TOC Composition</text>
+      <text x="700" y="203" text-anchor="end" class="code accent">PUT Composition/{id}</text>
+      <text x="60" y="229" class="detail">Section entries reference individual resources.</text>
+      <text x="60" y="251" class="detail">Absolute resource URLs match the corresponding entry fullUrl values.</text>
+    </g>
+
+    <g id="patient-entry">
+      <rect x="44" y="274" width="672" height="40" rx="6" class="entry"/>
+      <text x="60" y="300" class="resource">Patient</text>
+      <text x="700" y="300" text-anchor="end" class="code accent">PUT Patient/{id}</text>
+    </g>
+
+    <g id="advance-directive-entry">
+      <rect x="44" y="324" width="672" height="40" rx="6" class="entry"/>
+      <text x="60" y="350" class="resource">ADI DocumentReference</text>
+      <text x="700" y="350" text-anchor="end" class="code accent">PUT DocumentReference/{id}</text>
+    </g>
+
+    <g id="allergy-entry">
+      <rect x="44" y="374" width="672" height="40" rx="6" class="entry"/>
+      <text x="60" y="400" class="resource">AllergyIntolerance</text>
+      <text x="700" y="400" text-anchor="end" class="code accent">PUT AllergyIntolerance/{id}</text>
+    </g>
+
+    <text x="60" y="441" class="detail">Other clinical and supporting entries with their own requests</text>
+  </g>
+</svg>

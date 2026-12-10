@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="477" viewBox="0 0 760 477" role="img" aria-labelledby="title desc">
+  <title id="title">TOC Document Bundle structure</title>
+  <desc id="desc">A separate TOC DocumentReference links to the whole Document Bundle through content.attachment.url. The first entry is the TOC Composition. Its section entries resolve to resources inside the Bundle, which also contains the Patient and other supporting resources.</desc>
+  <defs>
+    <style>
+      text { fill: #172b3c; font-family: Arial, sans-serif; }
+      .heading { font-size: 22px; font-weight: bold; }
+      .resource { font-size: 18px; font-weight: bold; }
+      .detail { font-size: 16px; }
+      .code { font-family: Consolas, 'Liberation Mono', monospace; font-size: 16px; }
+      .entry { fill: #ffffff; stroke: #c3ccd3; }
+      .accent { fill: #784a17; }
+    </style>
+  </defs>
+
+  <g id="document-index">
+    <rect x="24" y="16" width="712" height="68" rx="8" fill="#edf3f8" stroke="#a4b5c3"/>
+    <text x="44" y="44" class="heading">TOC DocumentReference</text>
+    <text x="716" y="44" text-anchor="end" class="detail">Separate resource</text>
+    <text x="44" y="68" class="code">content.attachment.url</text>
+  </g>
+
+  <g id="attachment-link">
+    <line x1="380" y1="84" x2="380" y2="118" stroke="#85521c" stroke-width="2"/>
+    <polygon points="374,117 386,117 380,126" fill="#85521c"/>
+  </g>
+
+  <g id="document-bundle">
+    <rect x="24" y="128" width="712" height="332" rx="10" fill="#fff3e3" stroke="#b8803c" stroke-width="1.5"/>
+    <text x="44" y="159" class="heading">TOC Bundle</text>
+    <text x="716" y="159" text-anchor="end" class="code accent">type = document</text>
+
+    <g id="composition-entry">
+      <rect x="44" y="176" width="672" height="88" rx="6" class="entry"/>
+      <text x="60" y="203" class="resource">TOC Composition</text>
+      <text x="700" y="203" text-anchor="end" class="code accent">entry[0]</text>
+      <text x="60" y="229" class="detail">Section entries reference resources in this Bundle.</text>
+      <text x="60" y="251" class="detail">References may be absolute or relative.</text>
+    </g>
+
+    <g id="patient-entry">
+      <rect x="44" y="274" width="672" height="40" rx="6" class="entry"/>
+      <text x="60" y="300" class="resource">Patient</text>
+      <text x="700" y="300" text-anchor="end" class="detail">Composition subject</text>
+    </g>
+
+    <g id="advance-directive-entry">
+      <rect x="44" y="324" width="672" height="40" rx="6" class="entry"/>
+      <text x="60" y="350" class="resource">ADI DocumentReference</text>
+      <text x="700" y="350" text-anchor="end" class="detail">Advance Directives section</text>
+    </g>
+
+    <g id="allergy-entry">
+      <rect x="44" y="374" width="672" height="40" rx="6" class="entry"/>
+      <text x="60" y="400" class="resource">AllergyIntolerance</text>
+      <text x="700" y="400" text-anchor="end" class="detail">Allergies section</text>
+    </g>
+
+    <text x="60" y="441" class="detail">Other clinical and supporting entries</text>
+  </g>
+</svg>
