@@ -75,13 +75,15 @@ menu:
     Discipline-Specific Information: disciplines.html
     Security, Privacy, and Consent: security_privacy_consent.html
     Underlying Technologies: underlying_technologies.html
-  FHIR Artifacts:
-    Profiles: artifacts.html#structures-resource-profiles
-    Terminology Value Sets: artifacts.html#terminology-value-sets
-    Terminology Local Code Systems: artifacts.html#terminology-code-systems
+  Artifacts:
+    Artifacts Summary Table: artifacts.html#artifacts-table
+    Global Profiles: artifacts.html#global-profiles
+    Terminology Parameters: artifacts.html#terminology-parameters
+#    Terminology Value Sets: artifacts.html#terminology-value-sets
+#    Terminology Local Code Systems: artifacts.html#terminology-code-systems
 #    Examples: artifacts.html#example-example-instances
-    Search Parameters: search_parameters.html
-    Capability Statement: artifacts.html#behavior-capability-statements
+#    Search Parameters: search_parameters.html
+#    Capability Statement: artifacts.html#behavior-capability-statements
   Examples:
     TOC Example: toc_comprehensive_example.html
   Change Log: change_log.html
