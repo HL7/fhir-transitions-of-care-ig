@@ -3,15 +3,9 @@ There are two options in sending and receiving TOC data:
 * As a Document Bundle
 * As a Transaction Bundle
 
-The [Transition of Care Bundle profile](StructureDefinition-TOC-Bundle.html) supports two FHIR R4 exchange patterns. Use a Document Bundle when the receiving care team needs the transition summary as it was issued. Use a Transaction Bundle when the receiving FHIR server needs to store individual resources for queries, analytics, or quality-measure calculation.
-
-<blockquote class="stu-note">
-    <p>
-    The TOC Transaction Bundle option is currently experimental. We welcome your feedback.
-    </p>
-</blockquote>
-
 ### Document Bundle for a clinical handoff
+
+A document preserves the clinical context, resource versions, and internal references as assembled. A digital signature, when present, pertains to the issued document. Preserve that document as an immutable snapshot. When issuing an amended document, assign a new `Bundle.identifier` and manage the relationship between the document versions. A large handoff can carry more data than a receiver needs for a particular task, and the receiver must maintain the links among any records it extracts. [FHIR R4 document identity, signatures, and amendments](https://hl7.org/fhir/R4/documents.html).
 
 <figure class="text-center">
   <img class="img-responsive" style="width: 75%;" src="toc-document-bundle-structure.svg" alt="A separate TOC DocumentReference points to the Document Bundle. The Composition is the first entry and references resources within the Bundle." />
@@ -21,9 +15,16 @@ The [Transition of Care Bundle profile](StructureDefinition-TOC-Bundle.html) sup
 2. **Publish the document and its index.** Make the complete Bundle available at a retrievable URL. Publish a separate [TOC DocumentReference](StructureDefinition-TOC-DocumentReference.html) with `DocumentReference.content.attachment.url` pointing to that Bundle.
 3. **Retrieve and process the handoff.** Search for the TOC DocumentReference for the patient and follow its attachment URL. Use the Composition to navigate the sections and render the handoff. If the receiving EHR or data mart needs discrete records, extract and reconcile the relevant entries in its local store. [Comprehensive TOC document example](toc_comprehensive_example.html).
 
-A document preserves the clinical context, resource versions, and internal references as assembled. A digital signature, when present, pertains to the issued document. Preserve that document as an immutable snapshot. When issuing an amended document, assign a new `Bundle.identifier` and manage the relationship between the document versions. A large handoff can carry more data than a receiver needs for a particular task, and the receiver must maintain the links among any records it extracts. [FHIR R4 document identity, signatures, and amendments](https://hl7.org/fhir/R4/documents.html).
 
 ### Transaction Bundle for querying individual resources
+
+<blockquote class="stu-note">
+    <p>
+    The TOC Transaction Bundle option is currently experimental. We welcome your feedback.
+    </p>
+</blockquote>
+
+The [Transition of Care Bundle profile](StructureDefinition-TOC-Bundle.html) supports two FHIR R4 exchange patterns. Use a Document Bundle when the receiving care team needs the transition summary as it was issued. Use a Transaction Bundle when the receiving FHIR server needs to store individual resources for queries, analytics, or quality-measure calculation.
 
 <figure class="text-center">
   <img class="img-responsive" style="width: 75%;" src="toc-transaction-bundle-structure.svg" alt="The Transaction Bundle includes the TOC DocumentReference, Composition, and supporting resources. The DocumentReference points to the Composition. Each illustrated entry includes a PUT request." />
