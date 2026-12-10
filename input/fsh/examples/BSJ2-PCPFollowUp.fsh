@@ -1,7 +1,7 @@
 Instance: BSJ2-PCPFollowUp
 InstanceOf: $USCoreServiceRequest
 Usage: #example
-Title: "Example: Service Request to follow up with PCP"
+Title: "Example: BSJ2 Service Request to follow up with PCP"
 Description: "Service Request to follow up with PCP for fictional patient Betsy Smith-Johnson."
 
 * meta.profile = Canonical(us-core-servicerequest|8.0.1)

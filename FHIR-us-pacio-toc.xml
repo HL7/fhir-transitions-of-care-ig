@@ -26,6 +26,7 @@
 <artifact id="Condition/BSJ2-DiabetesDiagnosis" key="Condition-BSJ2-DiabetesDiagnosis" name="Example: BSJ2 Diabetes Diagnosis"/>
 <artifact id="CarePlan/BSJ2-DischargeCarePlan" key="CarePlan-BSJ2-DischargeCarePlan" name="Example: BSJ2 Discharge Care Plan"/>
 <artifact id="List/BSJ2-SMPMedList" key="List-BSJ2-SMPMedList" name="Example: BSJ2 Home Health Medication List"/>
+<artifact id="Condition/BSJ2-HyperlipidemiaDiagnosis" key="Condition-BSJ2-HyperlipidemiaDiagnosis" name="Example: BSJ2 Hyperlipidemia Diagnosis"/>
 <artifact id="MedicationRequest/BSJ2-SMPMedReq1" key="MedicationRequest-BSJ2-SMPMedReq1" name="Example: BSJ2 Medication request for Atorvastatin 40 MG Oral Tablet"/>
 <artifact id="MedicationRequest/BSJ2-SMPMedReq9" key="MedicationRequest-BSJ2-SMPMedReq9" name="Example: BSJ2 Medication request for empagliflozin 10 MG Oral Tablet [Jardiance]"/>
 <artifact id="MedicationRequest/BSJ2-SMPMedReq4" key="MedicationRequest-BSJ2-SMPMedReq4" name="Example: BSJ2 Medication request for sertraline 25 MG Oral Tablet"/>
@@ -33,6 +34,7 @@
 <artifact id="MedicationStatement/BSJ2-SMPMedStmt9" key="MedicationStatement-BSJ2-SMPMedStmt9" name="Example: BSJ2 Medication statement for empagliflozin 10 MG Oral Tablet [Jardiance]"/>
 <artifact id="MedicationStatement/BSJ2-SMPMedStmt4" key="MedicationStatement-BSJ2-SMPMedStmt4" name="Example: BSJ2 Medication statement for sertraline 25 MG Oral Tablet"/>
 <artifact id="Condition/BSJ2-ProblemList-PressureInjury" key="Condition-BSJ2-ProblemList-PressureInjury" name="Example: BSJ2 Pressure Injury"/>
+<artifact id="ServiceRequest/BSJ2-PCPFollowUp" key="ServiceRequest-BSJ2-PCPFollowUp" name="Example: BSJ2 Service Request to follow up with PCP"/>
 <artifact id="Bundle/Example-BSJ2-TOCBundle2" key="Bundle-Example-BSJ2-TOCBundle2" name="Example: BSJ2 Transition of Care Bundle"/>
 <artifact id="Composition/BSJ2-TOCComposition2" key="Composition-BSJ2-TOCComposition2" name="Example: BSJ2 Transitions of Care Clinical Document"/>
 <artifact id="Condition/BSJ2-DepressionDiagnosis" key="Condition-BSJ2-DepressionDiagnosis" name="Example: Depression Diagnosis"/>
@@ -56,7 +58,6 @@
 <artifact id="Condition/BSJ-HemiparesisDiagnosis" key="Condition-BSJ-HemiparesisDiagnosis" name="Example: Hemiparesis Diagnosis"/>
 <artifact id="List/BSJ-SMPMedList" key="List-BSJ-SMPMedList" name="Example: Home Medication List"/>
 <artifact id="Condition/BSJ-HyperlipidemiaDiagnosis" key="Condition-BSJ-HyperlipidemiaDiagnosis" name="Example: Hyperlipidemia Diagnosis"/>
-<artifact id="Condition/BSJ2-HyperlipidemiaDiagnosis" key="Condition-BSJ-HyperlipidemiaDiagnosis" name="Example: Hyperlipidemia Diagnosis"/>
 <artifact id="Condition/BSJ-HypertensionDiagnosis" key="Condition-BSJ-HypertensionDiagnosis" name="Example: Hypertension Diagnosis"/>
 <artifact id="Immunization/BSJ-Immunization-Fluzone" key="Immunization-BSJ-Immunization-Fluzone" name="Example: Immunization - Influenza, high-dose, quadrivalent, PF (Fluzone)"/>
 <artifact id="Immunization/BSJ-Immunization-PCV20" key="Immunization-BSJ-Immunization-PCV20" name="Example: Immunization - Pneumococcal Conjugate Vaccine, 20 Valent (PCV20)"/>
@@ -100,7 +101,6 @@
 <artifact id="PractitionerRole/Role-OT-JenCadbury" key="PractitionerRole-Role-OT-JenCadbury" name="Example: Role of Dr. Jen Cadbury"/>
 <artifact id="PractitionerRole/Role-Neuro-NuraMekel" key="PractitionerRole-Role-Neuro-NuraMekel" name="Example: Role of Dr. Nura Mekel"/>
 <artifact id="ServiceRequest/BSJ-PCPFollowUp" key="ServiceRequest-BSJ-PCPFollowUp" name="Example: Service Request to follow up with PCP"/>
-<artifact id="ServiceRequest/BSJ2-PCPFollowUp" key="ServiceRequest-BSJ-PCPFollowUp" name="Example: Service Request to follow up with PCP"/>
 <artifact id="Condition/BSJ-StrokeDiagnosis" key="Condition-BSJ-StrokeDiagnosis" name="Example: Stroke Diagnosis"/>
 <artifact id="Bundle/Example-Smith-Johnson-TOCBundle" key="Bundle-Example-Smith-Johnson-TOCBundle" name="Example: Transition of Care Bundle"/>
 <artifact id="Composition/BSJ-TOCComposition" key="Composition-BSJ-TOCComposition" name="Example: Transitions of Care Clinical Document"/>
@@ -155,6 +155,7 @@
 <page key="search_parameters" name="Recommended Search Parameters"/>
 <page key="security_privacy_consent" name="Security, Privacy, and Consent"/>
 <page key="disciplines" name="Selecting Discipline-Specific Data Elements from the CMS Data Element Library"/>
+<page key="toc_data_exchange" name="TOC Data Exchange"/>
 <page key="toc_comprehensive_example" name="TOC Example"/>
 <page key="toc" name="Table of Contents"/>
 <page key="underlying_technologies" name="Underlying Technologies"/>
