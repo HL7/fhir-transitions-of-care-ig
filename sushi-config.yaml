@@ -47,11 +47,20 @@ contact:
 # package id and the value is the version (or dev/current). For advanced
 # use cases, the value can be an object with keys for id, uri, and version.
 #
-dependencies:
+dependencies: # SUSHI resolves the @npm alias; bypass Publisher's broken pre-scan
   hl7.fhir.us.pacio-adi: current
   hl7.fhir.us.pacio-pfe: current
   hl7.fhir.us.smp: current
   hl7.fhir.us.core: 8.0.1
+  "uscore9@npm:hl7.fhir.us.core":
+    version: 9.0.0
+    id: uscore9
+    reason: |
+      Needed for PFE use of diagnostic report note
+  us.nlm.vsac:
+    uri: 'http://fhir.org/packages/us.nlm.vsac/ImplementationGuide/us.nlm.vsac'
+    version: 0.24.0
+    id: vsac
   hl7.fhir.uv.ips: 2.0.0
   hl7.fhir.us.dental-data-exchange: 1.0.0
   hl7.fhir.us.ccda: 1.2.0
@@ -77,8 +86,8 @@ menu:
     Underlying Technologies: underlying_technologies.html
   Artifacts:
     Artifacts Summary Table: artifacts.html#artifacts-table
-    Global Profiles: artifacts.html#global-profiles
-    Terminology Parameters: artifacts.html#terminology-parameters
+#    Global Profiles: artifacts.html#global-profiles
+#    Terminology Parameters: artifacts.html#terminology-parameters
 #    Terminology Value Sets: artifacts.html#terminology-value-sets
 #    Terminology Local Code Systems: artifacts.html#terminology-code-systems
 #    Examples: artifacts.html#example-example-instances
